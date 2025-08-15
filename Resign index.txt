@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReSign - Website Redesign Specialists | Manchester</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .before-after-container {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .before-after-slider {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 50%;
+            overflow: hidden;
+            border-right: 3px solid #fff;
+        }
+        
+        .before-after-slider img {
+            width: auto;
+            height: 100%;
+            max-width: none;
+        }
+        
+        .slider-handle {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #fff;
+            cursor: ew-resize;
+            transform: translateX(-50%);
+        }
+        
+        .slider-handle:after {
+            content: "↔";
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 44px;
+            height: 44px;
+            color: #fff;
+            background: #4f46e5;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-indigo-600 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-paint-brush text-2xl"></i>
+                <span class="text-xl font-bold">ReSign</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#services" class="hover:text-indigo-200 transition">Services</a>
+                <a href="#portfolio" class="hover:text-indigo-200 transition">Portfolio</a>
+                <a href="#pricing" class="hover:text-indigo-200 transition">Pricing</a>
+                <a href="#contact" class="hover:text-indigo-200 transition">Contact</a>
+            </div>
+            <button class="md:hidden text-xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-indigo-500 to-purple-600 text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Transform Your Website in Just <span class="text-yellow-300">3 Days</span></h1>
+                <p class="text-xl mb-8">We create stunning website redesigns that convert visitors into customers. See the difference with our free mockups!</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="bg-white text-indigo-600 font-bold py-3 px-6 rounded-lg hover:bg-gray-100 transition duration-300 text-center">Get Your Free Mockup</a>
+                    <a href="#portfolio" class="border-2 border-white text-white font-bold py-3 px-6 rounded-lg hover:bg-white hover:bg-opacity-10 transition duration-300 text-center">See Our Work</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80" alt="Website redesign" class="rounded-lg shadow-2xl floating">
+                <div class="absolute -bottom-5 -right-5 bg-yellow-400 text-gray-900 px-4 py-2 rounded-lg shadow-lg">
+                    <span class="font-bold">£997.97</span> - Starting Price
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Our <span class="text-indigo-600">Redesign</span> Process</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-search text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">1. Free Mockup</h3>
+                    <p class="text-gray-600">We create a free visual mockup to show you exactly how your redesigned website will look before you commit.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-pencil-ruler text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">2. Rapid Redesign</h3>
+                    <p class="text-gray-600">Our expert team completely transforms your website in just 3 days, implementing all agreed changes efficiently.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+                    <div class="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-rocket text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">3. Launch & Support</h3>
+                    <p class="text-gray-600">We handle the seamless launch of your new site and provide support to ensure everything works perfectly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Before & <span class="text-indigo-600">After</span> Examples</h2>
+            
+            <div class="mb-12">
+                <h3 class="text-xl font-bold mb-4 text-center">E-commerce Website Redesign</h3>
+                <div class="before-after-container h-96">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Before redesign" class="w-full h-full object-cover">
+                    <div class="before-after-slider">
+                        <img src="https://images.unsplash.com/photo-1481487196290-c152efe083f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="After redesign" class="w-full h-full object-cover">
+                    </div>
+                    <div class="slider-handle"></div>
+                </div>
+            </div>
+            
+            <div class="mb-12">
+                <h3 class="text-xl font-bold mb-4 text-center">Corporate Website Transformation</h3>
+                <div class="before-after-container h-96">
+                    <img src="https://images.unsplash.com/photo-1467232004584-a241de8b9c40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Before redesign" class="w-full h-full object-cover">
+                    <div class="before-after-slider">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="After redesign" class="w-full h-full object-cover">
+                    </div>
+                    <div class="slider-handle"></div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#contact" class="inline-block bg-indigo-600 text-white font-bold py-3 px-8 rounded-lg hover:bg-indigo-700 transition duration-300">Get Your Free Mockup</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Simple, Transparent <span class="text-indigo-600">Pricing</span></h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">We deliver exceptional value with our fixed-price website redesign packages. No hidden fees, just beautiful results.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-gray-50 border-2 border-indigo-200 rounded-lg p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-indigo-600 text-white px-4 py-1 text-sm font-bold">MOST POPULAR</div>
+                    <h3 class="text-2xl font-bold mb-4">HTML Website Redesign</h3>
+                    <p class="text-gray-600 mb-6">Perfect for businesses needing a complete visual overhaul of their existing HTML website.</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-indigo-600">£997.97</span>
+                        <span class="text-gray-500">one-time fee</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Complete visual redesign</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Mobile-responsive design</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>3-day turnaround</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Free mockup before payment</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full bg-indigo-600 text-white text-center font-bold py-3 px-6 rounded-lg hover:bg-indigo-700 transition duration-300">Get Started</a>
+                </div>
+                
+                <div class="bg-gray-50 border-2 border-gray-200 rounded-lg p-8">
+                    <h3 class="text-2xl font-bold mb-4">WordPress Upgrade</h3>
+                    <p class="text-gray-600 mb-6">For WordPress sites needing both visual and functional improvements with CMS capabilities.</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-indigo-600">£1,197.97</span>
+                        <span class="text-gray-500">one-time fee</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Everything in HTML package plus:</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>WordPress CMS integration</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Basic SEO optimization</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-2"></i>
+                            <span>Content management training</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="block w-full bg-indigo-600 text-white text-center font-bold py-3 px-6 rounded-lg hover:bg-indigo-700 transition duration-300">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-indigo-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">What Our <span class="text-indigo-600">Clients</span> Say</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"ReSign completely transformed our outdated website in just 3 days! The free mockup showed us exactly what to expect, and the final result exceeded our expectations."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mr-3">
+                            <span class="font-bold text-indigo-600">JD</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">James Dawson</h4>
+                            <p class="text-sm text-gray-500">Dawson & Co.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"The WordPress upgrade was worth every penny. Our team can now easily update content, and the modern design has increased our conversion rate by 40%."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mr-3">
+                            <span class="font-bold text-indigo-600">SM</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Sarah Mitchell</h4>
+                            <p class="text-sm text-gray-500">Mitchell Consulting</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Lee and his team delivered our new website faster than promised. The before/after difference is incredible - we've had so many compliments from clients!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 bg-indigo-100 rounded-full flex items-center justify-center mr-3">
+                            <span class="font-bold text-indigo-600">TR</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Thomas Reynolds</h4>
+                            <p class="text-sm text-gray-500">Reynolds Legal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4">Get Your <span class="text-indigo-400">Free</span> Mockup</h2>
+            <p class="text-center text-gray-300 mb-12 max-w-2xl mx-auto">Ready to see what your website could look like? Contact us today for your free mockup with no obligation.</p>
+            
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <div>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">Your Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <label for="phone" class="block mb-2 font-medium">Phone Number</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2 font-medium">Tell Us About Your Project</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">Request Free Mockup</button>
+                    </form>
+                </div>
+                
+                <div>
+                    <div class="bg-gray-800 p-8 rounded-lg h-full">
+                        <h3 class="text-2xl font-bold mb-6">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-indigo-600 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Our Office</h4>
+                                    <p class="text-gray-300">City Tower, New York St,<br>Manchester M1 4AJ</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-indigo-600 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Email Us</h4>
+                                    <p class="text-gray-300">lrushton7@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-indigo-600 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone-alt text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Call Us</h4>
+                                    <p class="text-gray-300">07412 651797</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-indigo-600 p-3 rounded-full mr-4">
+                                    <i class="fas fa-user-tie text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">CEO</h4>
+                                    <p class="text-gray-300">Lee Rushton</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-bold mb-4">Business Hours</h4>
+                            <div class="space-y-2">
+                                <div class="flex justify-between border-b border-gray-700 pb-2">
+                                    <span class="text-gray-300">Monday - Friday</span>
+                                    <span class="font-medium">9:00 AM - 6:00 PM</span>
+                                </div>
+                                <div class="flex justify-between border-b border-gray-700 pb-2">
+                                    <span class="text-gray-300">Saturday</span>
+                                    <span class="font-medium">10:00 AM - 4:00 PM</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-gray-300">Sunday</span>
+                                    <span class="font-medium">Closed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-paint-brush text-2xl text-indigo-400"></i>
+                        <span class="text-xl font-bold text-white">ReSign</span>
+                    </div>
+                    <p class="mt-2">Website Redesign Specialists</p>
+                </div>
+                
+                <div class="flex space-x-6 mb-4 md:mb-0">
+                    <a href="#" class="hover:text-white transition">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="hover:text-white transition">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="hover:text-white transition">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="hover:text-white transition">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+                
+                <div class="text-sm">
+                    <p>&copy; 2023 ReSign. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Before/After Slider Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const sliders = document.querySelectorAll('.before-after-container');
+            
+            sliders.forEach(slider => {
+                const sliderHandle = slider.querySelector('.slider-handle');
+                const beforeSlider = slider.querySelector('.before-after-slider');
+                let isDragging = false;
+                
+                function moveSlider(e) {
+                    if (!isDragging) return;
+                    
+                    let x = e.type === 'mousemove' ? e.clientX : e.touches[0].clientX;
+                    const rect = slider.getBoundingClientRect();
+                    let position = ((x - rect.left) / slider.offsetWidth) * 100;
+                    
+                    // Constrain between 0 and 100
+                    position = Math.max(0, Math.min(100, position));
+                    
+                    beforeSlider.style.width = `${position}%`;
+                    sliderHandle.style.left = `${position}%`;
+                }
+                
+                sliderHandle.addEventListener('mousedown', () => {
+                    isDragging = true;
+                });
+                
+                document.addEventListener('mouseup', () => {
+                    isDragging = false;
+                });
+                
+                document.addEventListener('mousemove', moveSlider);
+                
+                // Touch support
+                sliderHandle.addEventListener('touchstart', () => {
+                    isDragging = true;
+                });
+                
+                document.addEventListener('touchend', () => {
+                    isDragging = false;
+                });
+                
+                document.addEventListener('touchmove', moveSlider);
+            });
+        });
+    </script>
+<p style="border-radius: 8px; text-align: center; font-size: 12px; color: #fff; margin-top: 16px;position: fixed; left: 8px; bottom: 8px; z-index: 10; background: rgba(0, 0, 0, 0.8); padding: 4px 8px;">Made with <img src="https://enzostvs-deepsite.hf.space/logo.svg" alt="DeepSite Logo" style="width: 16px; height: 16px; vertical-align: middle;display:inline-block;margin-right:3px;filter:brightness(0) invert(1);"><a href="https://enzostvs-deepsite.hf.space" style="color: #fff;text-decoration: underline;" target="_blank" >DeepSite</a> - 🧬 <a href="https://enzostvs-deepsite.hf.space?remix=Rushaldo/resign" style="color: #fff;text-decoration: underline;" target="_blank" >Remix</a></p></body>
+</html>
